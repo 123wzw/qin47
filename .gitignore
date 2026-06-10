@@ -1,0 +1,17 @@
+node_modules/
+dist/
+dist-electron/
+build/
+release/
+*.log
+.DS_Store
+.env
+.env.local
+.vscode/
+.idea/
+*.tsbuildinfo
+output/
+batch_output/
+*.terrain
+*.db
+*.sqlite

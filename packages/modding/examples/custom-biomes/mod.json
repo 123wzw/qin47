@@ -1,0 +1,9 @@
+{
+  "id": "custom-biomes",
+  "name": "Custom Biomes",
+  "version": "1.0.0",
+  "author": "Terrain Forge Team",
+  "description": "Adds custom biomes like Volcanic Wasteland, Crystal Forest, and Floating Islands",
+  "category": "worldgen",
+  "dependencies": []
+}

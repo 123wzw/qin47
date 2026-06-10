@@ -1,0 +1,44 @@
+{
+  "name": "@terrain-forge/editor",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Terrain Forge Editor - Electron + React UI",
+  "main": "./dist-electron/main.js",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build && electron-builder",
+    "electron:dev": "vite & electron .",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@terrain-forge/shared": "0.1.0",
+    "@terrain-forge/noise": "0.1.0",
+    "@terrain-forge/terrain": "0.1.0",
+    "@terrain-forge/engine": "0.1.0",
+    "@terrain-forge/octree": "0.1.0",
+    "@terrain-forge/storage": "0.1.0",
+    "@terrain-forge/modding": "0.1.0",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0"
+  },
+  "devDependencies": {
+    "@types/react": "^18.2.0",
+    "@types/react-dom": "^18.2.0",
+    "@vitejs/plugin-react": "^4.2.0",
+    "typescript": "^5.3.0",
+    "vite": "^5.0.0",
+    "electron": "^28.0.0",
+    "electron-builder": "^24.9.0"
+  },
+  "build": {
+    "appId": "com.terrainforge.editor",
+    "productName": "Terrain Forge",
+    "directories": {
+      "output": "release"
+    },
+    "files": [
+      "dist/**/*",
+      "dist-electron/**/*"
+    ]
+  }
+}

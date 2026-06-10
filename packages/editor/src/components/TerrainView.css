@@ -1,0 +1,56 @@
+.terrain-view {
+  width: 100%;
+  height: 100%;
+  position: relative;
+  overflow: hidden;
+}
+
+.terrain-canvas {
+  width: 100%;
+  height: 100%;
+  display: block;
+  cursor: grab;
+}
+
+.terrain-canvas:active {
+  cursor: grabbing;
+}
+
+.view-controls-hint {
+  position: absolute;
+  bottom: 16px;
+  right: 16px;
+  background: rgba(15, 26, 48, 0.9);
+  border: 1px solid #2a3f5f;
+  border-radius: 8px;
+  padding: 12px 16px;
+  font-size: 12px;
+  color: #8899aa;
+  backdrop-filter: blur(8px);
+}
+
+.hint-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 6px;
+}
+
+.hint-item:last-child {
+  margin-bottom: 0;
+}
+
+.hint-key {
+  padding: 2px 8px;
+  background: #2a3f5f;
+  border-radius: 4px;
+  color: #5dade2;
+  font-size: 11px;
+  font-weight: 500;
+  min-width: 60px;
+  text-align: center;
+}
+
+.hint-text {
+  color: #aabbcc;
+}

@@ -1,0 +1,11 @@
+export { HeightMapGenerator } from "./heightMapGenerator";
+export { BiomeSystem } from "./biomeSystem";
+export type { BiomeSample } from "./biomeSystem";
+export { CaveSystem } from "./caveSystem";
+export { RiverSystem } from "./riverSystem";
+export type { RiverPath, Lake, RiverErosionResult } from "./riverSystem";
+export { TerrainGenerator } from "./terrainGenerator";
+export { TerrainMeshBuilder } from "./terrainMeshBuilder";
+export type { MeshData, MeshBuildOptions } from "./terrainMeshBuilder";
+export { GeologicalTimeSimulator, PREHISTORIC_ERAS } from "./geologicalTime";
+export { EcosystemSimulator, DEFAULT_PLANT_SPECIES } from "./ecosystem";

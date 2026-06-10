@@ -1,0 +1,20 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": {
+    "outDir": "./dist",
+    "rootDir": "./src",
+    "jsx": "react-jsx",
+    "lib": ["ES2020", "DOM", "DOM.Iterable"],
+    "types": ["node"]
+  },
+  "include": ["src/**/*", "vite.config.ts"],
+  "references": [
+    { "path": "../shared" },
+    { "path": "../noise" },
+    { "path": "../terrain" },
+    { "path": "../engine" },
+    { "path": "../octree" },
+    { "path": "../storage" },
+    { "path": "../modding" }
+  ]
+}

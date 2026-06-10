@@ -1,0 +1,56 @@
+.status-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 32px;
+  padding: 0 16px;
+  background: #0f1a30;
+  border-top: 1px solid #2a3f5f;
+  font-size: 12px;
+}
+
+.status-left,
+.status-right {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.status-item {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: #aabbcc;
+}
+
+.status-icon {
+  font-size: 13px;
+}
+
+.status-label {
+  color: #667788;
+}
+
+.status-value {
+  font-weight: 500;
+  color: #d0d8e0;
+}
+
+.status-value.fps.good {
+  color: #27ae60;
+}
+
+.status-value.fps.warn {
+  color: #f39c12;
+}
+
+.status-value.fps.bad {
+  color: #e74c3c;
+}
+
+.status-divider {
+  width: 1px;
+  height: 16px;
+  background: #2a3f5f;
+  margin: 0 4px;
+}

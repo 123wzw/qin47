@@ -1,0 +1,19 @@
+{
+  "name": "terrain-forge",
+  "private": true,
+  "version": "0.1.0",
+  "description": "A procedural terrain generation engine with editor",
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "build": "npm run build --workspaces --if-present",
+    "dev": "npm run dev --workspace=@terrain-forge/editor",
+    "cli": "npm run start --workspace=@terrain-forge/cli --",
+    "test": "npm run test --workspaces --if-present"
+  },
+  "devDependencies": {
+    "typescript": "^5.3.0",
+    "@types/node": "^20.10.0"
+  }
+}

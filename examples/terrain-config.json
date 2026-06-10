@@ -1,0 +1,124 @@
+{
+  "seed": 12345,
+  "worldSize": 1024,
+  "chunkSize": 64,
+  "maxHeight": 200,
+  "seaLevel": 40,
+  "noiseLayers": [
+    {
+      "type": "simplex",
+      "frequency": 0.0008,
+      "amplitude": 1,
+      "octaves": 4,
+      "persistence": 0.5,
+      "lacunarity": 2,
+      "weight": 0.7
+    },
+    {
+      "type": "perlin",
+      "frequency": 0.003,
+      "amplitude": 0.5,
+      "octaves": 3,
+      "persistence": 0.6,
+      "lacunarity": 2,
+      "weight": 0.3
+    }
+  ],
+  "biomes": [
+    {
+      "id": "deep_ocean",
+      "name": "Deep Ocean",
+      "minHeight": 0,
+      "maxHeight": 0.25,
+      "minMoisture": 0,
+      "maxMoisture": 1,
+      "color": { "r": 0.05, "g": 0.15, "b": 0.4 },
+      "properties": { "temperature": 0.5 }
+    },
+    {
+      "id": "ocean",
+      "name": "Ocean",
+      "minHeight": 0.25,
+      "maxHeight": 0.4,
+      "minMoisture": 0,
+      "maxMoisture": 1,
+      "color": { "r": 0.1, "g": 0.3, "b": 0.6 },
+      "properties": { "temperature": 0.5 }
+    },
+    {
+      "id": "beach",
+      "name": "Beach",
+      "minHeight": 0.38,
+      "maxHeight": 0.45,
+      "minMoisture": 0.2,
+      "maxMoisture": 0.8,
+      "color": { "r": 0.9, "g": 0.85, "b": 0.6 },
+      "properties": { "temperature": 0.7 }
+    },
+    {
+      "id": "grassland",
+      "name": "Grassland",
+      "minHeight": 0.45,
+      "maxHeight": 0.65,
+      "minMoisture": 0.3,
+      "maxMoisture": 0.7,
+      "color": { "r": 0.35, "g": 0.6, "b": 0.25 },
+      "properties": { "temperature": 0.5 }
+    },
+    {
+      "id": "forest",
+      "name": "Forest",
+      "minHeight": 0.45,
+      "maxHeight": 0.7,
+      "minMoisture": 0.6,
+      "maxMoisture": 1,
+      "color": { "r": 0.2, "g": 0.5, "b": 0.2 },
+      "properties": { "temperature": 0.5 }
+    },
+    {
+      "id": "desert",
+      "name": "Desert",
+      "minHeight": 0.45,
+      "maxHeight": 0.65,
+      "minMoisture": 0,
+      "maxMoisture": 0.3,
+      "color": { "r": 0.9, "g": 0.75, "b": 0.4 },
+      "properties": { "temperature": 0.85 }
+    },
+    {
+      "id": "mountains",
+      "name": "Mountains",
+      "minHeight": 0.65,
+      "maxHeight": 0.85,
+      "minMoisture": 0,
+      "maxMoisture": 1,
+      "color": { "r": 0.4, "g": 0.4, "b": 0.4 },
+      "properties": { "temperature": 0.3 }
+    },
+    {
+      "id": "snow_peaks",
+      "name": "Snow Peaks",
+      "minHeight": 0.8,
+      "maxHeight": 1,
+      "minMoisture": 0,
+      "maxMoisture": 1,
+      "color": { "r": 0.95, "g": 0.95, "b": 1 },
+      "properties": { "temperature": 0.1 }
+    }
+  ],
+  "caveConfig": {
+    "enabled": true,
+    "density": 0.5,
+    "frequency": 0.02,
+    "thickness": 0.15,
+    "minHeight": 0.2,
+    "maxHeight": 0.8
+  },
+  "riverConfig": {
+    "enabled": true,
+    "count": 10,
+    "minSourceHeight": 0.6,
+    "erosionStrength": 0.8,
+    "depositionStrength": 0.3
+  }
+}

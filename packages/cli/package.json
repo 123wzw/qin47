@@ -1,0 +1,28 @@
+{
+  "name": "@terrain-forge/cli",
+  "version": "0.1.0",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "bin": {
+    "terrain-forge": "./dist/cli.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "start": "node ./dist/cli.js"
+  },
+  "dependencies": {
+    "@terrain-forge/shared": "0.1.0",
+    "@terrain-forge/noise": "0.1.0",
+    "@terrain-forge/terrain": "0.1.0",
+    "@terrain-forge/storage": "0.1.0",
+    "@terrain-forge/modding": "0.1.0",
+    "commander": "^11.1.0",
+    "chalk": "^5.3.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.3.0",
+    "@types/node": "^20.10.0"
+  }
+}
